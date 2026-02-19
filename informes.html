@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lummy Finanzas en Orden</title>
+        <link rel="stylesheet" href="informes.css">
+        
+    </head>
+    <body>
+        <header class="encabezado">
+            <h1>Mis informes</h1>
+        </header>
+        <main>
+            <section class="contenido-reportes">
+                <h2>Selecciona el filtro del informe</h2>
+
+                <!-- Filtro y botón -->
+                <div style="display: flex; gap: 15px; margin-bottom: 20px; flex-wrap: wrap;">
+                <select id="filtro-tipo" style="flex: 1; padding: 8px 12px; border-radius: 10px; border: 1px solid #ddd; font-size: 14px;">
+                    <option value="diario">Diario</option>
+                    <option value="semanal">Semanal</option>
+                    <option value="mensual">Mensual</option>
+                </select>
+
+                <button id="btn-generar" style="background-color: #9ecff7; color: white; border: none; padding: 10px 20px; border-radius: 25px; cursor: pointer; font-size: 14px;">
+                    Generar Informe
+                </button>
+                </div>
+
+                <!-- Balance -->
+                <h2>Balance</h2>
+                <ul id="balance-dia">
+                <li><span>Ingresos</span><span>$0</span></li>
+                <li><span>Gastos</span><span>$0</span></li>
+                <li><span>Balance</span><span>$0</span></li>
+                </ul>
+
+                <!-- Lista de movimientos -->
+                <h2>Movimientos</h2>
+                <ul id="lista-movimientos">
+                </ul>
+
+                 <button class="boton-pdf">Exportar PDF</button>
+            </section>
+        </main>
+
+
+        <footer class="final-pagina">
+            <nav class="botones-inferiores">
+                <a href="index.html" class="btn-inferior"><img src="inicio.png" width="40" height="40"><br>Inicio</a>
+                <a href="informes.html" class="btn-inferior"><img src="informes.png" width="40" height="40"><br>Informes</a>
+                <a href="movimientos.html#formulario" class="btn-inferior" id="btn-agregar"><img src="Agregar.png" width="40" height="40"><br>Agregar</a>
+                <a href="graficos.html" class="btn-inferior"><img src="graficos.png" width="40" height="40"><br>Gráficos</a>
+                <a href="perfil.html" class="btn-inferior"><img src="yo.png" width="40" height="40"><br>Yo</a>
+            </nav>
+        </footer>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="informes.js"></script>
+        <script src="pdf.js"></script>
+
+    </body>
+</html>

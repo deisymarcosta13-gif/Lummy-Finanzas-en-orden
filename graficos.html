@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lummy Finanzas en Orden</title>
+        <link rel="stylesheet" href="graficos.css">
+    </head>
+    <body>
+        <header class="encabezado">
+            <h1>Mis graficos</h1>
+        </header>
+
+        <main>
+            <section class="contenido-graficos">
+
+                <!-- Contenedor unificado de filtros + gráfico + resumen -->
+                <div class="graficos-contenedor">
+                    <!-- Filtros -->
+                    <div class="filtros">
+                        <label for="periodo">Período:</label>
+                        <select id="periodo">
+                            <option value="diario">Diario</option>
+                            <option value="semanal">Semanal</option>
+                            <option value="mensual" selected>Mensual</option>
+                        </select>
+
+                        <label for="tipo">Tipo:</label>
+                        <select id="tipo">
+                            <option value="ingresos">Ingresos</option>
+                            <option value="gastos">Gastos</option>
+                        </select>
+                    </div>
+
+                    <!-- Gráfico y resumen -->
+                    <canvas id="graficoCategorias"></canvas>
+                    <p id="resumenCategorias"></p>
+                </div>
+
+            </section>
+        </main>
+
+    
+        <footer class="final-pagina">
+            <nav class="botones-inferiores">
+                <a href="index.html" class="btn-inferior"><img src="inicio.png" width="40" height="40"><br>Inicio</a>
+                <a href="informes.html" class="btn-inferior"><img src="informes.png" width="40" height="40"><br>Informes</a>
+                <a href="movimientos.html" class="btn-inferior" id="btn-agregar"><img src="Agregar.png" width="40" height="40"><br>Agregar</a>
+                <a href="graficos.html" class="btn-inferior"><img src="graficos.png" width="40" height="40"><br>Gráficos</a>
+                <a href="perfil.html" class="btn-inferior"><img src="yo.png" width="40" height="40"><br>Yo</a>
+            </nav>
+        </footer>
+
+        <!-- Chart.js para los gráficos -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+        <!-- html2canvas para capturar los gráficos y el informe -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+        <!-- jsPDF para generar el PDF -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+        <!-- Tu script personalizado de gráficos -->
+        <script src="graficos.js"></script>
+
+    </body>
+</html>

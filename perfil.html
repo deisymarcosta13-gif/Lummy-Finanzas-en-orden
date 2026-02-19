@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lummy Finanzas en Orden</title>
+        <link rel="stylesheet" href="perfil.css">
+    </head>
+    <body>
+        <header class="encabezado">
+            <h1>Mi perfil</h1>
+        </header>
+
+        <main>
+           <section id="usuario">
+                <h2>Mi perfil</h2>
+                <img src="perfil.png" alt="Foto de perfil" width="100" height="100" style="border-radius: 50%;"> 
+                <p><strong>Nombre:</strong> <span id="nombreUsuario"></span></p>
+                <p><strong>Correo:</strong> <span id="correoUsuario"></span></p>
+           </section>
+
+           <section id="preferencias">
+             <h3>Preferencias</h3>
+            <label for="idioma">Idioma:</label>
+            <select id="idioma" name="idioma">
+                <option value="es">Español</option>
+                <option value="en">Inglés</option>
+            </select>
+            <br><br>
+            <label for="moneda">Moneda:</label>
+            <select id="moneda" name="moneda">
+                <option value="COP">COP</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+            </select>
+           </section>
+
+            <section id="configuracion">
+                <h3>Configuración</h3>
+                <label for="notificaciones">Notificaciones:</label> 
+                <select id="notificaciones" name="notificaciones">
+                    <option value="activas">Activas</option>
+                    <option value="no_activas">No activas</option>
+                </select>
+                 <button id="btnManual">Manual de usuario</button>
+                 <button id="btnConsejos">Consejos financieros</button>
+                 <button id="btnTerminos">Términos y condiciones</button>
+            </section>
+            <section  id="acciones">
+                <br>
+                <button disabled>Guardar</button>
+                <button id="btnCerrarSesion">Cerrar sesión</button>
+
+
+            </section>
+            
+
+        </main>
+    
+        <footer class="final-pagina">
+            <nav class="botones-inferiores">
+                <a href="index.html" class="btn-inferior"><img src="inicio.png" width="40" height="40"><br>Inicio</a>
+                <a href="informes.html" class="btn-inferior"><img src="informes.png" width="40" height="40"><br>Informes</a>
+                <a href="movimientos.html" class="btn-inferior" id="btn-agregar"><img src="Agregar.png" width="40" height="40"><br>Agregar</a>
+                <a href="graficos.html" class="btn-inferior"><img src="graficos.png" width="40" height="40"><br>Gráficos</a>
+                <a href="perfil.html" class="btn-inferior"><img src="yo.png" width="40" height="40"><br>Yo</a>
+            </nav>
+        </footer>
+        <script src="perfil.js"></script>
+
+    </body>
+</html>

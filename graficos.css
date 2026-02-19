@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ff;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.encabezado {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #E9D5FF;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    z-index: 1000;
+}
+
+.encabezado h1 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* MAIN pegadito */
+main {
+    flex: 1;
+    overflow-y: auto;
+    padding: 80px 0 80px 0;
+    display: flex;
+    justify-content: center; 
+    width: 100vw; 
+}
+
+/* Contenedor de gráficos */
+.graficos-contenedor {
+    width: 100%;        
+    max-width: 8000px;  
+    background-color: #f9f9f9; 
+    padding: 15px;       
+    border-radius: 12px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 8px;           
+}
+
+
+
+/* Filtros */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px; 
+    margin-bottom: 0;
+}
+
+.filtros label {
+    font-weight: bold;
+    font-size: 15px;
+    color: #4B0082;
+}
+
+.filtros select {
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #A78BFA;
+    font-size: 15px;
+    background-color: #C084FC;
+    color: white;
+}
+
+/* Gráfico */
+#graficoCategorias {
+    width: 90%;
+    max-width: 350px;
+    height: 250px;
+    margin: 0;
+}
+
+
+
+/* Resumen debajo del gráfico */
+#resumenCategorias {
+    font-size: 15px;
+    color: #6B21A8;
+    text-align: center;
+    font-weight: bold;
+    line-height: 1;
+    margin-top: 0; 
+}
+.final-pagina {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #E9D5FF;
+  padding: 8px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.botones-inferiores {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+
+.btn-inferior {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.btn-inferior img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #C084FC;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.btn-inferior img:hover {
+  transform: scale(1.1);
+}
+
+.btn-inferior img:hover {
+    transform: scale(1.1);
+}

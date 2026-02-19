@@ -1,0 +1,125 @@
+body{
+    background-color: #E9D5FF;
+    font-family: Arial, sans-serif;
+    color: #64748B;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.form-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 90%;          
+    max-width: 400px;   
+    margin: auto;
+}
+
+
+input[type="email"], input[type="password"], input[type="text"], .form-control {
+    width: 100%;          
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #64748B;
+    box-sizing: border-box;
+}
+
+
+button, .btn-primary {
+    display: inline-block;
+    background-color:  #7DD3FC !important;  /* Sobrescribe Bootstrap */
+    border: none !important;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    width: 100%;        
+
+button:hover, .btn-primary:hover {
+    background-color: #9F7AEA !important;
+}
+
+
+a{
+    text-decoration: none;
+    color:#9F7AEA;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 15px;
+}
+
+input[type="email"], input[type="password"], input[type="text"] {
+    width: 100%;     
+    max-width: 350px; 
+}
+
+#mensaje {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 0.3s ease;
+}
+
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 2px solid #28a745;
+}
+
+.mensaje-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 2px solid #dc3545;
+}
+
+
+
+@media (max-width: 576px) {
+    .form-container {
+        padding: 15px 20px; 
+    }
+    input[type="email"], input[type="password"], input[type="text"] {
+        font-size: 14px;
+        padding: 8px;
+    }
+    button {
+        font-size: 15px;
+        padding: 8px 15px;
+    }
+}
+
+/* Ajuste extra para que el texto de los inputs y botones se vea bien en móviles muy pequeños */
+@media (max-width: 400px) {
+    input[type="email"], input[type="password"], input[type="text"] {
+        font-size: 13px;
+        padding: 6px;
+    }
+    button {
+        font-size: 14px;
+        padding: 6px 12px;
+    }
+}
+}
